@@ -147,6 +147,7 @@
 | [0283-move-zeroes](https://github.com/ridaafreen-er/LeetCode/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/ridaafreen-er/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/ridaafreen-er/LeetCode/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/ridaafreen-er/LeetCode/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/ridaafreen-er/LeetCode/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/ridaafreen-er/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0763-partition-labels](https://github.com/ridaafreen-er/LeetCode/tree/master/0763-partition-labels) |
@@ -229,6 +230,7 @@
 | [0322-coin-change](https://github.com/ridaafreen-er/LeetCode/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/ridaafreen-er/LeetCode/tree/master/0337-house-robber-iii) |
 | [0338-counting-bits](https://github.com/ridaafreen-er/LeetCode/tree/master/0338-counting-bits) |
+| [0392-is-subsequence](https://github.com/ridaafreen-er/LeetCode/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/ridaafreen-er/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/ridaafreen-er/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/ridaafreen-er/LeetCode/tree/master/0494-target-sum) |
@@ -343,6 +345,7 @@
 | [0344-reverse-string](https://github.com/ridaafreen-er/LeetCode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/ridaafreen-er/LeetCode/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/ridaafreen-er/LeetCode/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/ridaafreen-er/LeetCode/tree/master/0392-is-subsequence) |
 | [0399-evaluate-division](https://github.com/ridaafreen-er/LeetCode/tree/master/0399-evaluate-division) |
 | [0412-fizz-buzz](https://github.com/ridaafreen-er/LeetCode/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/ridaafreen-er/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
