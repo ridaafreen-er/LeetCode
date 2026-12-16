@@ -98,6 +98,7 @@
 | [1514-path-with-maximum-probability](https://github.com/ridaafreen-er/LeetCode/tree/master/1514-path-with-maximum-probability) |
 | [1584-min-cost-to-connect-all-points](https://github.com/ridaafreen-er/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 | [1672-richest-customer-wealth](https://github.com/ridaafreen-er/LeetCode/tree/master/1672-richest-customer-wealth) |
+| [1732-find-the-highest-altitude](https://github.com/ridaafreen-er/LeetCode/tree/master/1732-find-the-highest-altitude) |
 ## Math
 |  |
 | ------- |
@@ -491,6 +492,7 @@
 | [0238-product-of-array-except-self](https://github.com/ridaafreen-er/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/ridaafreen-er/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/ridaafreen-er/LeetCode/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/ridaafreen-er/LeetCode/tree/master/1732-find-the-highest-altitude) |
 ## Greedy
 |  |
 | ------- |
